@@ -1,0 +1,63 @@
+/* BACKGROUND HALAMAN */
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+}
+
+/* KARTU UTAMA */
+.card {
+    width: 650px;
+    margin: 80px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* JUDUL */
+h1 {
+    text-align: center;
+}
+
+/* SUBTITLE */
+.subtitle {
+    text-align: center;
+    color: gray;
+}
+
+/* FORM INPUT */
+.form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    flex: 1;
+}
+
+/* TOMBOL */
+button {
+    padding: 10px 15px;
+    background-color: hotpink;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* TABEL */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+/* TOTAL */
+h2 {
+    text-align: right;
+}

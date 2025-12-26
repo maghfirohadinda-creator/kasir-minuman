@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kasir Minuman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>🍹 Kasir Minuman</h1>
+    <p class="subtitle">Masukkan data pembelian</p>
+
+    <div class="form">
+        <input type="text" id="nama" placeholder="Nama minuman (Es Teh)">
+        <input type="number" id="harga" placeholder="Harga">
+        <input type="number" id="jumlah" placeholder="Jumlah">
+        <button onclick="tambah()">Tambah</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Minuman</th>
+                <th>Harga</th>
+                <th>Jumlah</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody id="data"></tbody>
+    </table>
+
+    <h2>Total: Rp <span id="total">0</span></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
